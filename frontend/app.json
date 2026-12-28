@@ -1,0 +1,75 @@
+{
+  "expo": {
+    "name": "Personal Assistant",
+    "slug": "personal-assistant",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/Ikon N koral di latar biru gelap.png",
+    "scheme": "personal-assistant",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/Ikon N koral di latar biru gelap.png"
+    },
+    "android": {
+      "package": "com.nara.personalassistant",
+      "softwareKeyboardLayoutMode": "resize",
+      "adaptiveIcon": {
+        "backgroundColor": "#101724",
+        "foregroundImage": "./assets/Ikon N koral di latar biru gelap.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/Ikon N koral di latar biru gelap.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/Ikon N koral di latar biru gelap.png",
+          "imageWidth": 240,
+          "resizeMode": "contain",
+          "backgroundColor": "#101724"
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "NARA memakai Face ID untuk membuka akun di HP ini."
+        }
+      ],
+      "expo-image",
+      "expo-web-browser",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "NARA memakai foto yang kamu pilih untuk profil dan membaca struk belanja.",
+          "cameraPermission": "NARA memakai kamera untuk memotret struk belanja.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#286247",
+          "defaultChannel": "nara-reminders-v2",
+          "sounds": [
+            "./assets/sounds/nara_reminder.wav"
+          ]
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
